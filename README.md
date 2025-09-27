@@ -45,7 +45,7 @@ To specify the parameters of SanText+,  refer to `task_set.py`.  In particular:
 | `attack_num_epochs` & `attacker_lr` | Attacker training rounds & learning rate                     |
 | `vocab_size`                        | We select the top `vocab_size` most frequent token to speed up the attacker training. |
 | `train_size`  (`test_size`)         | Size of the token-level training set (test set) of the attacker |
-| ` test_sentence_size`               | Size of the sentence-level test set of the attacker          |
+| `test_sentence_size`               | Size of the sentence-level test set of the attacker          |
 
 ## Results 
 
